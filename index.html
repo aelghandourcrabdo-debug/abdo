@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عبدالفتاح الغندور — مطوّر أنظمة أعمال</title>
+<meta name="description" content="عبدالفتاح الغندور (عبده) — مطوّر full-stack يبني أنظمة أعمال لشركات في مصر والخليج: منصات مالية، مطاعم، ومقاولات. كل الأنظمة على الصفحة شغالة فعليًا على بيانات نموذجية.">
+<meta name="theme-color" content="#f6f2ea">
+<link rel="canonical" href="https://aelghandourcrabdo-debug.github.io/abdo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="عبدالفتاح الغندور — مطوّر أنظمة أعمال">
+<meta property="og:description" content="أنظمة أعمال شغالة: منصة FP&A لموزّع أدوية خليجي، منصة إدارة مطاعم لمصر والخليج، نظام مقاولات.">
+<meta property="og:url" content="https://aelghandourcrabdo-debug.github.io/abdo/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316150f'/%3E%3Cpath d='M16 44V20h6l10 14 10-14h6v24h-6V31l-10 13-10-13v13z' fill='%23f6f2ea'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f2ea;
+  --paper-2:#efe9dd;
+  --ink:#16150f;
+  --ink-soft:#3b382f;
+  --muted:#6f6a5d;
+  --line:#d8d0bf;
+  --line-soft:#e5dfd1;
+  --accent:#1e5b45;
+  --accent-soft:#dfe9e1;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --sans:"IBM Plex Sans Arabic","Segoe UI",system-ui,-apple-system,sans-serif;
+  --wrap:1060px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-weight:400;
+  font-size:16px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+p{margin:0}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.25;letter-spacing:0}
+::selection{background:var(--accent);color:var(--paper)}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:clamp(20px,5vw,40px)}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--muted)}
+[dir=ltr] .mono{letter-spacing:.08em}
+.hr{height:1px;background:var(--line);border:0;margin:0}
+
+/* ---------- top bar ---------- */
+.top{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding-block:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;font-weight:500;font-size:15px}
+.brand .mark{
+  width:26px;height:26px;border-radius:6px;background:var(--ink);color:var(--paper);
+  display:grid;place-items:center;font-family:var(--mono);font-size:12px;font-weight:500;flex:none;
+}
+.lang{display:flex;align-items:center;gap:2px;background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{
+  font:inherit;font-size:12px;font-family:var(--mono);letter-spacing:.06em;
+  border:0;background:transparent;color:var(--muted);cursor:pointer;
+  padding:4px 11px;border-radius:999px;line-height:1.4;
+}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.lang button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+<style>
+/* ---------- hero ---------- */
+.hero{padding-block:clamp(28px,5vw,56px) clamp(40px,6vw,72px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,.75fr);gap:clamp(28px,5vw,64px);align-items:start}
+.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:22px;color:var(--muted);font-size:13px}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--accent);flex:none}
+h1{font-size:clamp(30px,4.4vw,46px);letter-spacing:-.01em}
+h1 .given{display:block}
+h1 .known{
+  display:block;margin-top:10px;font-family:var(--mono);font-size:clamp(12px,1.5vw,14px);
+  font-weight:400;letter-spacing:.06em;color:var(--muted);
+}
+.intro{margin-top:26px;font-size:clamp(16px,1.9vw,18.5px);line-height:1.95;color:var(--ink-soft);max-width:56ch}
+.intro strong{font-weight:500;color:var(--ink)}
+.hero-facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:28px;color:var(--muted);font-size:13px}
+.hero-facts span{display:inline-flex;align-items:center;gap:7px}
+.hero-facts span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent);opacity:.7;flex:none}
+
+/* ---------- photo slot ---------- */
+.photo{margin:0}
+.photo-slot{
+  position:relative;aspect-ratio:1/1;border:1px solid var(--line);
+  background:
+    linear-gradient(135deg,transparent calc(50% - .5px),var(--line-soft) 50%,transparent calc(50% + .5px)),
+    linear-gradient(45deg,transparent calc(50% - .5px),var(--line-soft) 50%,transparent calc(50% + .5px)),
+    var(--paper-2);
+  display:grid;place-items:center;overflow:hidden;
+}
+.photo-slot img{width:100%;height:100%;object-fit:cover}
+.photo-slot .ph{
+  text-align:center;color:var(--muted);font-size:12px;line-height:1.9;
+  background:var(--paper);padding:10px 14px;border:1px solid var(--line);
+}
+.photo-slot .ph b{display:block;font-weight:500;color:var(--ink-soft);font-size:12.5px}
+.photo figcaption{margin-top:10px;font-size:11.5px;color:var(--muted);line-height:1.7}
+
+/* ---------- work ---------- */
+.work{padding-block:clamp(34px,5vw,52px) 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 24px;padding-bottom:18px;border-bottom:1px solid var(--ink)}
+.sec-head h2{font-size:15px;font-weight:600;letter-spacing:.01em}
+.sec-head .note{color:var(--muted);font-size:12.5px}
+
+.proj{
+  display:grid;grid-template-columns:64px minmax(0,1fr);gap:clamp(12px,3vw,32px);
+  padding-block:clamp(26px,3.4vw,38px);border-bottom:1px solid var(--line-soft);
+}
+.proj .num{font-family:var(--mono);font-size:12.5px;color:var(--muted);padding-top:6px;letter-spacing:.06em}
+.proj h3{font-size:clamp(19px,2.4vw,23px);letter-spacing:-.005em}
+.proj .alt{margin-top:5px;font-family:var(--mono);font-size:11.5px;letter-spacing:.07em;color:var(--muted)}
+.proj .problem{margin-top:14px;font-size:15.5px;color:var(--ink);line-height:1.8;max-width:64ch}
+.proj .inside{margin-top:10px;font-size:14.5px;color:var(--muted);line-height:1.95;max-width:70ch}
+.proj .meta{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px 16px;font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;color:var(--muted)}
+.proj .meta i{font-style:normal;opacity:.45}
+.open{
+  display:inline-flex;align-items:center;gap:8px;margin-top:18px;
+  font-size:14px;font-weight:500;color:var(--accent);
+  border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent);
+  padding-bottom:2px;transition:border-color .15s ease,gap .15s ease;
+}
+.open:hover{border-color:var(--accent);gap:11px}
+.open:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.open .arw{font-family:var(--mono);font-size:13px;line-height:1}
+.versions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.versions a{
+  display:inline-flex;align-items:baseline;gap:8px;
+  border:1px solid var(--line);background:var(--paper);
+  padding:9px 14px;font-size:13.5px;transition:border-color .15s ease,background .15s ease;
+}
+.versions a:hover{border-color:var(--ink);background:var(--paper-2)}
+.versions a small{font-family:var(--mono);font-size:10.5px;color:var(--muted);letter-spacing:.04em}
+.caveat{
+  margin-top:16px;display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;color:var(--muted);background:var(--paper-2);
+  border:1px solid var(--line-soft);padding:7px 12px;
+}
+.caveat::before{content:"";width:6px;height:6px;border-radius:50%;border:1px solid var(--muted);flex:none}
+</style>
+<style>
+/* ---------- contact ---------- */
+.contact{padding-block:clamp(44px,7vw,76px)}
+.contact .lead{color:var(--muted);font-size:13.5px;margin-bottom:18px}
+.mail{
+  display:inline-block;font-family:var(--mono);font-size:clamp(17px,3.2vw,26px);
+  letter-spacing:-.01em;color:var(--ink);border-bottom:2px solid var(--accent);
+  padding-bottom:6px;word-break:break-word;
+}
+.mail:hover{color:var(--accent)}
+.mail:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;padding:12px 20px;font-size:14px;font-weight:500;
+  border:1px solid var(--ink);transition:background .15s ease,color .15s ease,border-color .15s ease;
+}
+.btn .ico{width:15px;height:15px;flex:none;fill:currentColor}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn.solid:hover{background:var(--accent);border-color:var(--accent)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.contact-foot{margin-top:26px;color:var(--muted);font-size:12.5px;max-width:52ch;line-height:1.9}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);padding-block:22px 34px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;color:var(--muted);font-size:12px}
+.foot a{border-bottom:1px solid transparent}
+.foot a:hover{border-color:var(--line);color:var(--ink)}
+
+/* ---------- responsive ---------- */
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .photo{max-width:220px;order:2}
+  .hero-grid > .hero-text{order:1}
+  .proj{grid-template-columns:1fr;gap:8px}
+  .proj .num{padding-top:0}
+  body{font-size:15.5px}
+}
+@media (max-width:520px){
+  .top{padding-block:16px}
+  .hero{padding-top:20px}
+  .proj h3{font-size:19.5px}
+  .proj .problem{font-size:15px}
+  .proj .inside{font-size:14px}
+  .versions{flex-direction:column;align-items:stretch}
+  .versions a{justify-content:space-between}
+  .actions .btn{flex:1 1 auto;justify-content:center}
+  .mail{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+}
+@media print{
+  body{background:#fff}
+  .lang,.actions{display:none}
+  a{color:#000}
+}
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <a class="brand" href="#top">
+    <span class="mark">ع</span>
+    <span data-ar="عبدالفتاح الغندور" data-en="Abdelfattah El-Ghandour">عبدالفتاح الغندور</span>
+  </a>
+  <div class="lang" role="group" aria-label="Language / اللغة">
+    <button type="button" id="btn-ar" aria-pressed="true" lang="ar">عربي</button>
+    <button type="button" id="btn-en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="wrap hero">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <div class="eyebrow" data-ar="مطوّر full-stack — أنظمة أعمال" data-en="Full-stack developer — business systems">مطوّر full-stack — أنظمة أعمال</div>
+        <h1>
+          <span class="given" data-ar="عبدالفتاح الغندور" data-en="Abdelfattah El-Ghandour">عبدالفتاح الغندور</span>
+          <span class="known" data-ar="يُعرف بـ عبده · Abdo" data-en="Known as Abdo">يُعرف بـ عبده · Abdo</span>
+        </h1>
+        <p class="intro" data-ar="ببني الأنظمة اللي الشركات بتشتغل عليها فعليًا: مالية، مطاعم، مقاولات. كل نظام على الصفحة دي شغّال دلوقتي على بيانات نموذجية — افتحه واضغط فيه بنفسك قبل ما تقرأ أي كلام عني. بشتغل من مصر مع شركات في مصر والخليج، والكود مكتوب من الصفر: الواجهة، والحساب المالي، والصلاحيات، وسجل التدقيق." data-en="I build the systems companies actually run on: finance, restaurants, contracting. Every system on this page is live right now on sample data — open it and click through it before you read anything about me. I work from Egypt with companies in Egypt and the Gulf, and the code is written from scratch: the interface, the financial logic, the permissions and the audit trail.">ببني الأنظمة اللي الشركات بتشتغل عليها فعليًا: مالية، مطاعم، مقاولات. كل نظام على الصفحة دي شغّال دلوقتي على بيانات نموذجية — افتحه واضغط فيه بنفسك قبل ما تقرأ أي كلام عني. بشتغل من مصر مع شركات في مصر والخليج، والكود مكتوب من الصفر: الواجهة، والحساب المالي، والصلاحيات، وسجل التدقيق.</p>
+        <div class="hero-facts">
+          <span data-ar="مصر والخليج" data-en="Egypt &amp; the Gulf">مصر والخليج</span>
+          <span data-ar="أنظمة مالية · مطاعم · مقاولات" data-en="Finance · restaurants · contracting">أنظمة مالية · مطاعم · مقاولات</span>
+          <span data-ar="عربي وإنجليزي، RTL كامل" data-en="Arabic &amp; English, full RTL">عربي وإنجليزي، RTL كامل</span>
+        </div>
+      </div>
+      <figure class="photo">
+        <!-- صورة شخصية: استبدل عنصر .photo-slot بالكامل بـ <img src="abdo.jpg" alt="عبدالفتاح الغندور"> -->
+        <div class="photo-slot" id="photo-slot">
+          <div class="ph" data-ar="<b>مكان الصورة</b>مربع مربّع — استبدله بصورتك" data-en="<b>Photo slot</b>Square frame — swap in your photo"><b>مكان الصورة</b>مربع مربّع — استبدله بصورتك</div>
+        </div>
+        <figcaption data-ar="صورة شخصية، إطار مربّع." data-en="Portrait photo, square frame.">صورة شخصية، إطار مربّع.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="wrap work" id="work">
+    <div class="sec-head">
+      <h2 data-ar="أنظمة شغالة" data-en="Live systems">أنظمة شغالة</h2>
+      <div class="note" data-ar="٤ أنظمة · ٦ نسخ حيّة · كلها على بيانات نموذجية" data-en="4 systems · 6 live builds · all on sample data">٤ أنظمة · ٦ نسخ حيّة · كلها على بيانات نموذجية</div>
+    </div>
+
+    <article class="proj">
+      <div class="num">01</div>
+      <div>
+        <h3 data-ar="منصة التخطيط والتحليل المالي" data-en="FP&amp;A platform">منصة التخطيط والتحليل المالي</h3>
+        <div class="alt" data-ar="FP&amp;A SUITE · موزّع أدوية خليجي" data-en="FP&amp;A SUITE · Gulf pharma distributor">FP&amp;A SUITE · موزّع أدوية خليجي</div>
+        <p class="problem" data-ar="اتبنى على مواصفات موزّع أدوية في الخليج بيبيع في ٦ دول، وعنده مخزون بصلاحية ومرتجعات ومخصصات — محتاج كل أرقامه تتقرأ من مكان واحد بدل ملفات متفرقة." data-en="Built to the specification of a Gulf pharma distributor selling across six countries, with expiring inventory, returns and provisions — the numbers had to be read in one place instead of scattered spreadsheets.">اتبنى على مواصفات موزّع أدوية في الخليج بيبيع في ٦ دول، وعنده مخزون بصلاحية ومرتجعات ومخصصات — محتاج كل أرقامه تتقرأ من مكان واحد بدل ملفات متفرقة.</p>
+        <p class="inside" data-ar="تلات قوائم مترابطة (دخل، مركز مالي، تدفقات نقدية) بتتبني من ٨ جداول مساندة: إيراد، تكلفة مباشرة، رواتب، أصول ثابتة، دين، مخزون وصلاحية ومرتجعات ومخصصات. ٦ دول وعملات متعددة مع تحويل عملة، ٦ أنواع سيناريوهات، وتحليل انحراف سعر / كمية / مزيج / عملة / تكلفة. صلاحيات على مستوى الدولة والوحدة، اعتماد مزدوج، وسجل تدقيق بيسجل المستخدم والحقل والقيمة القديمة والجديدة." data-en="Three linked statements (P&amp;L, balance sheet, cash flow) built from eight supporting schedules: revenue, direct cost, payroll, fixed assets, debt, and inventory with expiry, returns and provisions. Six countries, multi-currency with FX, six scenario types, and variance split into price / volume / mix / FX / cost. Permissions at country and unit level, a two-step approval, and an audit trail recording user, field, old value and new value.">تلات قوائم مترابطة (دخل، مركز مالي، تدفقات نقدية) بتتبني من ٨ جداول مساندة: إيراد، تكلفة مباشرة، رواتب، أصول ثابتة، دين، مخزون وصلاحية ومرتجعات ومخصصات. ٦ دول وعملات متعددة مع تحويل عملة، ٦ أنواع سيناريوهات، وتحليل انحراف سعر / كمية / مزيج / عملة / تكلفة. صلاحيات على مستوى الدولة والوحدة، اعتماد مزدوج، وسجل تدقيق بيسجل المستخدم والحقل والقيمة القديمة والجديدة.</p>
+        <div class="meta">
+          <span data-ar="السعودية والخليج" data-en="Saudi Arabia &amp; the Gulf">السعودية والخليج</span><i>·</i>
+          <span data-ar="ر.س / د.إ / ر.ق" data-en="SAR / AED / QAR">ر.س / د.إ / ر.ق</span><i>·</i>
+          <span data-ar="٣ قوائم من ٨ جداول" data-en="3 statements from 8 schedules">٣ قوائم من ٨ جداول</span>
+        </div>
+        <a class="open" href="https://aelghandourcrabdo-debug.github.io/fpa-suite/" target="_blank" rel="noopener">
+          <span data-ar="افتح المنصة" data-en="Open the platform">افتح المنصة</span><span class="arw">↗</span>
+        </a>
+        <div><span class="caveat" data-ar="نسخة شغالة على بيانات نموذجية لشركة افتراضية — مش أرقام عميل حقيقي" data-en="Working build on sample data for a fictional company — not a client's real numbers">نسخة شغالة على بيانات نموذجية لشركة افتراضية — مش أرقام عميل حقيقي</span></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="num">02</div>
+      <div>
+        <h3 data-ar="الموديل المالي — ٣٦ شهر" data-en="Financial model — 36 months">الموديل المالي — ٣٦ شهر</h3>
+        <div class="alt" data-ar="FP&amp;A MODEL · ٣ قوائم · ٣ سيناريوهات" data-en="FP&amp;A MODEL · 3 statements · 3 scenarios">FP&amp;A MODEL · ٣ قوائم · ٣ سيناريوهات</div>
+        <p class="problem" data-ar="موديل ثلاثي القوائم لشركة من أول شهر لـ ٣٦ شهر، بسيناريوهات بتتغير وتعيد حساب كل حاجة — بدل ملف واحد ثابت." data-en="A three-statement model for a company from month one to month 36, where scenarios change and recompute everything — instead of one frozen spreadsheet.">موديل ثلاثي القوائم لشركة من أول شهر لـ ٣٦ شهر، بسيناريوهات بتتغير وتعيد حساب كل حاجة — بدل ملف واحد ثابت.</p>
+        <p class="inside" data-ar="٨ جداول مساندة و٣ سيناريوهات (أساسي، أفضل، أسوأ)، و١١ فحص اتزان بيتنفذوا على الموديل نفسه: الأصول = الالتزامات + حقوق الملكية في كل شهر، النقد في الميزانية = نقد التدفقات، الأرباح المحتجزة تتدحرج من صافي الربح، والسنوي = مجموع الشهور. أدوار واعتماد، سجل تدقيق، وتصدير CSV." data-en="Eight supporting schedules and three scenarios (base, upside, downside), plus eleven balance checks that run on the model itself: assets equal liabilities plus equity in every month, balance-sheet cash equals cash-flow cash, retained earnings roll from net income, and annual equals the sum of months. Roles and approval, an audit log, and CSV export.">٨ جداول مساندة و٣ سيناريوهات (أساسي، أفضل، أسوأ)، و١١ فحص اتزان بيتنفذوا على الموديل نفسه: الأصول = الالتزامات + حقوق الملكية في كل شهر، النقد في الميزانية = نقد التدفقات، الأرباح المحتجزة تتدحرج من صافي الربح، والسنوي = مجموع الشهور. أدوار واعتماد، سجل تدقيق، وتصدير CSV.</p>
+        <div class="meta">
+          <span data-ar="السعودية" data-en="Saudi Arabia">السعودية</span><i>·</i>
+          <span data-ar="ر.س" data-en="SAR">ر.س</span><i>·</i>
+          <span data-ar="٣٦ شهر" data-en="36 months">٣٦ شهر</span>
+        </div>
+        <a class="open" href="https://aelghandourcrabdo-debug.github.io/fpa-model/" target="_blank" rel="noopener">
+          <span data-ar="افتح الموديل" data-en="Open the model">افتح الموديل</span><span class="arw">↗</span>
+        </a>
+        <div><span class="caveat" data-ar="نسخة شغالة على بيانات نموذجية — كل الفحوصات ناجحة على البيانات دي" data-en="Working build on sample data — every balance check passes on this data">نسخة شغالة على بيانات نموذجية — كل الفحوصات ناجحة على البيانات دي</span></div>
+      </div>
+    </article>
+    <article class="proj">
+      <div class="num">03</div>
+      <div>
+        <h3 data-ar="منصة إدارة المطاعم" data-en="Restaurant operations platform">منصة إدارة المطاعم</h3>
+        <div class="alt" data-ar="RESTAURANT PLATFORM · نسختين: مصر والخليج" data-en="RESTAURANT PLATFORM · two markets: Egypt and the Gulf">RESTAURANT PLATFORM · نسختين: مصر والخليج</div>
+        <p class="problem" data-ar="مجموعة مطاعم متعددة الفروع محتاجة الصالة والمطبخ والمخزون والتقرير اليومي يتقفلوا في نفس النظام، مش في أربع أدوات منفصلة." data-en="A multi-branch restaurant group needs the floor, the kitchen, inventory and the daily close in one system, not four disconnected tools.">مجموعة مطاعم متعددة الفروع محتاجة الصالة والمطبخ والمخزون والتقرير اليومي يتقفلوا في نفس النظام، مش في أربع أدوات منفصلة.</p>
+        <p class="inside" data-ar="لوحة تحكم مركزية لكل الفروع، كاشير طاولات، شاشة مطبخ بتستقبل الطلب لحظة إرساله من الكاشير، جرد يومي بيحسب الفرق بين الفعلي والنظري تلقائيًا ويسجّل الهدر، وتقرير يومي بيتصدّر CSV. نفس المنصة اشتغلت بنسختين: مصرية بالجنيه المصري وخليجية بالريال القطري — المنيو وأسعار كل فرع على حدة." data-en="A central dashboard across branches, a table POS, a kitchen display that receives the ticket the moment the cashier sends it, a daily stock count that computes actual-versus-theoretical variance and logs waste, and a daily report that exports to CSV. The same platform runs in two builds: Egyptian pounds for Egypt and Qatari riyals for the Gulf — menu and prices set per branch.">لوحة تحكم مركزية لكل الفروع، كاشير طاولات، شاشة مطبخ بتستقبل الطلب لحظة إرساله من الكاشير، جرد يومي بيحسب الفرق بين الفعلي والنظري تلقائيًا ويسجّل الهدر، وتقرير يومي بيتصدّر CSV. نفس المنصة اشتغلت بنسختين: مصرية بالجنيه المصري وخليجية بالريال القطري — المنيو وأسعار كل فرع على حدة.</p>
+        <div class="meta">
+          <span data-ar="مصر والخليج" data-en="Egypt &amp; the Gulf">مصر والخليج</span><i>·</i>
+          <span data-ar="ج.م / ر.ق" data-en="EGP / QAR">ج.م / ر.ق</span><i>·</i>
+          <span data-ar="٣ نسخ" data-en="3 builds">٣ نسخ</span>
+        </div>
+        <div class="versions">
+          <a href="https://aelghandourcrabdo-debug.github.io/restaurant-platform-demo-eg/" target="_blank" rel="noopener">
+            <span data-ar="النسخة المصرية" data-en="Egypt build">النسخة المصرية</span><small>EGP</small>
+          </a>
+          <a href="https://aelghandourcrabdo-debug.github.io/restaurant-platform-demo/" target="_blank" rel="noopener">
+            <span data-ar="نسخة الخليج" data-en="Gulf build">نسخة الخليج</span><small>QAR</small>
+          </a>
+          <a href="https://aelghandourcrabdo-debug.github.io/restaurant-demo/" target="_blank" rel="noopener">
+            <span data-ar="نسخة للعرض فقط" data-en="Read-only demo">نسخة للعرض فقط</span><small data-ar="للإرسال للعملاء" data-en="for prospects">للإرسال للعملاء</small>
+          </a>
+        </div>
+        <div><span class="caveat" data-ar="النسخ التلاتة شغالة على بيانات وهمية بالكامل — مفيش حفظ لأي تعديل" data-en="All three builds run on fully fictional data — nothing is saved">النسخ التلاتة شغالة على بيانات وهمية بالكامل — مفيش حفظ لأي تعديل</span></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="num">04</div>
+      <div>
+        <h3 data-ar="نظام إدارة المقاولات" data-en="Contracting management system">نظام إدارة المقاولات</h3>
+        <div class="alt" data-ar="CONTRACTING · مشروعات وتوريدات ومستخلصات" data-en="CONTRACTING · projects, procurement, payment certificates">CONTRACTING · مشروعات وتوريدات ومستخلصات</div>
+        <p class="problem" data-ar="شركة مقاولات بتدير مشروعات وأوامر شراء ومستخلصات مقاولي باطن في نفس الوقت، وكل رقم لازم يوصل لتكلفة البند اللي اتخصم منه." data-en="A contracting company running projects, purchase orders and subcontractor payment certificates at once, where every number has to trace back to the line item it was charged to.">شركة مقاولات بتدير مشروعات وأوامر شراء ومستخلصات مقاولي باطن في نفس الوقت، وكل رقم لازم يوصل لتكلفة البند اللي اتخصم منه.</p>
+        <p class="inside" data-ar="مشاريع وبنود ومقايسة وتسعير لكل بند بهامش مستهدف، أوامر شراء بدورة استلام وتوريد، تكلفة فعلية مقابل مخطط لكل مشروع، ومستخلصات مقاولي باطن بمحتجز ٥٪ لحد التسليم النهائي. ومعاهم الموردين والمخازن والموظفين وتقييم الأداء." data-en="Projects, line items and a priced bill of quantities with a target margin per item, purchase orders with a receiving and issuing cycle, actual-versus-plan cost per project, and subcontractor payment certificates holding a 5% retention until final handover. Suppliers, warehouses, staff and performance reviews sit alongside them.">مشاريع وبنود ومقايسة وتسعير لكل بند بهامش مستهدف، أوامر شراء بدورة استلام وتوريد، تكلفة فعلية مقابل مخطط لكل مشروع، ومستخلصات مقاولي باطن بمحتجز ٥٪ لحد التسليم النهائي. ومعاهم الموردين والمخازن والموظفين وتقييم الأداء.</p>
+        <div class="meta">
+          <span data-ar="مصر" data-en="Egypt">مصر</span><i>·</i>
+          <span data-ar="ج.م" data-en="EGP">ج.م</span><i>·</i>
+          <span data-ar="نموذج شاشات" data-en="Screens prototype">نموذج شاشات</span>
+        </div>
+        <a class="open" href="https://aelghandourcrabdo-debug.github.io/system-demo/" target="_blank" rel="noopener">
+          <span data-ar="افتح النموذج" data-en="Open the prototype">افتح النموذج</span><span class="arw">↗</span>
+        </a>
+        <div><span class="caveat" data-ar="نموذج شاشات على بيانات وهمية — الأزرار مش متصلة بقاعدة بيانات" data-en="Screens prototype on fictional data — buttons are not wired to a database">نموذج شاشات على بيانات وهمية — الأزرار مش متصلة بقاعدة بيانات</span></div>
+      </div>
+    </article>
+  </section>
+  <section class="wrap contact" id="contact">
+    <div class="sec-head">
+      <h2 data-ar="تواصل" data-en="Contact">تواصل</h2>
+      <div class="note" data-ar="مصر والخليج · عربي وإنجليزي" data-en="Egypt &amp; the Gulf · Arabic &amp; English">مصر والخليج · عربي وإنجليزي</div>
+    </div>
+    <div style="padding-top:26px">
+      <p class="lead" data-ar="لو عندك نظام محتاج يتعمل، أو عايز تشوف أي نظام من اللي فوق على بياناتك — ابعت على الإيميل:" data-en="If you need a system built, or you want to see any of the above running on your own data — email me:">لو عندك نظام محتاج يتعمل، أو عايز تشوف أي نظام من اللي فوق على بياناتك — ابعت على الإيميل:</p>
+      <a class="mail" href="mailto:aelghandourcrabdo@gmail.com">aelghandourcrabdo@gmail.com</a>
+      <div class="actions">
+        <a class="btn solid" href="https://wa.me/201275531303" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.37c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.24 8.24zm4.52-6.17c-.25-.12-1.47-.72-1.7-.8-.23-.09-.4-.13-.57.12-.17.25-.65.8-.8.96-.15.17-.29.19-.54.06-.25-.12-1.06-.39-2.02-1.25-.75-.66-1.25-1.48-1.4-1.73-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.57-1.35-.78-1.85-.2-.48-.41-.42-.57-.42h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.6.12.17 1.75 2.67 4.23 3.74.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+          <span data-ar="واتساب" data-en="WhatsApp">واتساب</span>
+        </a>
+        <a class="btn ghost" href="https://github.com/aelghandourcrabdo-debug" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.4-3.88-1.4-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+      <p class="contact-foot" data-ar="الرقم مش مكتوب على الصفحة عشان ما يتسحبش بالبوتات — بيتفتح من زرار واتساب على طول. الإيميل هو الطريقة الأسرع." data-en="The phone number is not printed on this page so scrapers cannot pick it up — the WhatsApp button opens the chat directly. Email is the fastest way to reach me.">الرقم مش مكتوب على الصفحة عشان ما يتسحبش بالبوتات — بيتفتح من زرار واتساب على طول. الإيميل هو الطريقة الأسرع.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span data-ar="© ٢٠٢٦ عبدالفتاح محمد حسن الغندور" data-en="© 2026 Abdelfattah Mohamed Hassan El-Ghandour">© ٢٠٢٦ عبدالفتاح محمد حسن الغندور</span>
+    <span data-ar="مستضافة على GitHub Pages" data-en="Hosted on GitHub Pages">مستضافة على GitHub Pages</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var COPY = {
+    ar: {
+      title: "عبدالفتاح الغندور — مطوّر أنظمة أعمال",
+      desc: "عبدالفتاح الغندور (عبده) — مطوّر full-stack يبني أنظمة أعمال لشركات في مصر والخليج: منصات مالية، مطاعم، ومقاولات. كل الأنظمة على الصفحة شغالة فعليًا على بيانات نموذجية."
+    },
+    en: {
+      title: "Abdelfattah El-Ghandour — Business systems developer",
+      desc: "Abdelfattah El-Ghandour (Abdo) — full-stack developer building business systems for companies in Egypt and the Gulf: finance, restaurants, contracting. Every system on this page is live on sample data."
+    }
+  };
+  var nodes = document.querySelectorAll("[data-ar][data-en]");
+  var btnAr = document.getElementById("btn-ar");
+  var btnEn = document.getElementById("btn-en");
+  var metaDesc = document.querySelector('meta[name="description"]');
+  var ogTitle = document.querySelector('meta[property="og:title"]');
+  var ogDesc = document.querySelector('meta[property="og:description"]');
+
+  function apply(lang){
+    var l = (lang === "en") ? "en" : "ar";
+    var html = document.documentElement;
+    html.setAttribute("lang", l);
+    html.setAttribute("dir", l === "ar" ? "rtl" : "ltr");
+    for (var i = 0; i < nodes.length; i++){
+      var v = nodes[i].getAttribute("data-" + l);
+      if (v !== null) nodes[i].innerHTML = v;
+    }
+    document.title = COPY[l].title;
+    if (metaDesc) metaDesc.setAttribute("content", COPY[l].desc);
+    if (ogTitle) ogTitle.setAttribute("content", COPY[l].title);
+    if (ogDesc) ogDesc.setAttribute("content", COPY[l].desc);
+    btnAr.setAttribute("aria-pressed", String(l === "ar"));
+    btnEn.setAttribute("aria-pressed", String(l === "en"));
+    try { localStorage.setItem("abdo-lang", l); } catch(e){}
+  }
+
+  btnAr.addEventListener("click", function(){ apply("ar"); });
+  btnEn.addEventListener("click", function(){ apply("en"); });
+
+  var saved = null;
+  try { saved = localStorage.getItem("abdo-lang"); } catch(e){}
+  if (saved === "en") apply("en");
+})();
+</script>
+</body>
+</html>
